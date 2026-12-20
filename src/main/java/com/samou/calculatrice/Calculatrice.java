@@ -21,6 +21,6 @@ public class Calculatrice {
         if (b == 0) {
             throw new ArithmeticException("Division par zero impossible");
         }
-        return (double) a / b;
+        return (double) (a / b);
     }
 }
