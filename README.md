@@ -10,3 +10,8 @@ mvn clean package
 ```
 
 Les tests JUnit 5 sont lances pendant la phase `test`, le jar est produit dans `target/`.
+
+## Integration continue
+
+Ce depot est construit automatiquement par Jenkins (Poll SCM) a chaque nouveau commit sur la branche main.
+
