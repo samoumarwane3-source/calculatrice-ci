@@ -1,0 +1,12 @@
+# calculatrice-ci
+
+Projet Maven utilise pour l'activite n°2 du cours DevOps : mise en place d'un pipeline
+d'integration continue avec Jenkins.
+
+## Construire en local
+
+```
+mvn clean package
+```
+
+Les tests JUnit 5 sont lances pendant la phase `test`, le jar est produit dans `target/`.
